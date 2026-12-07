@@ -52,3 +52,5 @@ The app runs at [http://localhost:3000](http://localhost:3000).
 | `Review` | Hoverable star rating used on the detail view |
 
 Watched movies live in React state for the current session. Refreshing the page clears the list.
+
+#### please note : i kept app-1.js as well here, so that you can play around local data. 
